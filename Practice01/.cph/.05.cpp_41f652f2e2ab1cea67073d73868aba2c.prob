@@ -1,0 +1,1 @@
+{"name":"Local: 05","url":"d:\\Compro\\Practice01\\05.cpp","tests":[{"id":1796536539797,"input":"5 \n1 4 2 1 4","output":"2"},{"id":1796536856140,"input":"3\n99 7 99","output":"7"},{"id":1796536864531,"input":"1\n15","output":"15"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Compro\\Practice01\\05.cpp","group":"local","local":true}
